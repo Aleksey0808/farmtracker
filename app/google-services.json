@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "111122344893",
+    "project_id": "farmtracker-67a92",
+    "storage_bucket": "farmtracker-67a92.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111122344893:android:c052e76b855df1d1db00d4",
+        "android_client_info": {
+          "package_name": "com.ffaarmttracckeer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgOGh_kzF1DKne1UUJkzhrMgnf-F-C_Xw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

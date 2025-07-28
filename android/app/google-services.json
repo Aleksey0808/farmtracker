@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "243702533313",
+    "project_id": "flockmanager-1a376",
+    "storage_bucket": "flockmanager-1a376.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243702533313:android:7d320bd05a153135ff1840",
+        "android_client_info": {
+          "package_name": "com.fllocckkmaanaggeer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7c-SmiGiVjljESxyrYQ0PsZGiMhxAAfM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
